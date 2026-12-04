@@ -1,0 +1,111 @@
+{
+  "query_cases": [
+    {
+      "name": "valid_topic_ai",
+      "input": "Artificial Intelligence",
+      "expected_valid": true,
+      "expected_cleaned": "Artificial Intelligence"
+    },
+    {
+      "name": "valid_topic_padded",
+      "input": "   Renewable   Energy  ",
+      "expected_valid": true,
+      "expected_cleaned": "Renewable Energy"
+    },
+    {
+      "name": "empty_string",
+      "input": "",
+      "expected_valid": false
+    },
+    {
+      "name": "whitespace_only",
+      "input": "   \t\n  ",
+      "expected_valid": false
+    },
+    {
+      "name": "nonsense_consonant_mash",
+      "input": "zxcvbnmqwerty",
+      "expected_valid": false
+    },
+    {
+      "name": "digits_only",
+      "input": "12345678",
+      "expected_valid": false
+    }
+  ],
+  "sample_work_payload": {
+    "id": "https://openalex.org/W4300000001",
+    "doi": "https://doi.org/10.1000/ai-energy-2024",
+    "display_name": "Artificial Intelligence for Grid-Scale Renewable Energy Forecasting",
+    "publication_year": 2024,
+    "publication_date": "2024-05-14",
+    "cited_by_count": 42,
+    "authorships": [
+      {"author": {"display_name": "Ada Lovelace"}},
+      {"author": {"display_name": "Alan Turing"}}
+    ],
+    "primary_topic": {"display_name": "Renewable Energy Forecasting"},
+    "topics": [
+      {"display_name": "Renewable Energy Forecasting"},
+      {"display_name": "Machine Learning"}
+    ],
+    "open_access": {"is_oa": true, "oa_status": "gold"},
+    "primary_location": {
+      "landing_page_url": "https://example.org/paper/ai-grid",
+      "source": {"display_name": "Journal of Clean Energy AI"}
+    },
+    "funders": [{"display_name": "National Science Foundation"}],
+    "abstract_inverted_index": {
+      "Artificial": [0],
+      "intelligence": [1],
+      "improves": [2],
+      "grid": [3],
+      "forecasting.": [4]
+    },
+    "relevance_score": 145.5
+  },
+  "sample_award_payload": {
+    "id": "https://openalex.org/G9000000001",
+    "display_name": "AI-Driven Climate Resilience Grid Optimization",
+    "description": "Research award developing resilient forecasting models for solar and wind grids.",
+    "funder_award_id": "NSF-2400192",
+    "funder": {
+      "id": "https://openalex.org/F4320306076",
+      "display_name": "National Science Foundation"
+    },
+    "amount": 450000.0,
+    "currency": "USD",
+    "amount_usd": 450000.0,
+    "start_date": "2023-09-01",
+    "end_date": "2026-08-31",
+    "start_year": 2023,
+    "end_year": 2026,
+    "lead_investigator": {
+      "given_name": "Grace",
+      "family_name": "Hopper",
+      "affiliation": {"name": "MIT Energy Initiative"}
+    },
+    "recipients": [
+      {"display_name": "MIT Energy Initiative", "country_code": "US"}
+    ],
+    "landing_page_url": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2400192",
+    "doi": null,
+    "funded_outputs_count": 7,
+    "funding_type": "grant",
+    "funder_scheme": "Smart and Autonomous Systems",
+    "primary_topic": {"display_name": "Artificial Intelligence"},
+    "relevance_score": 180.0
+  },
+  "sample_funder_payload": {
+    "id": "https://openalex.org/F4320306076",
+    "display_name": "National Science Foundation",
+    "alternate_titles": ["NSF", "USNSF"],
+    "country_code": "US",
+    "description": "United States government agency",
+    "homepage_url": "https://www.nsf.gov",
+    "awards_count": 692993,
+    "works_count": 2275508,
+    "cited_by_count": 130531898,
+    "summary_stats": {"h_index": 2362}
+  }
+}
